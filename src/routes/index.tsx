@@ -99,7 +99,6 @@ const HERO_H = 2016;
 const craneLamps = [
   { x: 710, y: 134, delay: "0.62s", side: true },
   { x: 1759, y: 237, delay: "0.62s", side: false },
-  { x: 3094, y: 72, delay: "1.05s", side: true },
 ];
 
 const buildingGlints = [{ x: 1688, y: 860, delay: "0.62s" }];
@@ -159,7 +158,7 @@ function Home() {
         <div className="relative z-[2] mx-auto flex min-h-[92vh] max-w-6xl flex-col justify-end px-4 py-24">
           <p className="text-sm font-semibold tracking-widest text-orange">GIBEZA PROPERTY INVESTMENTS</p>
           <p className="mt-4 max-w-2xl text-lg text-[#f4f1ec]/85">
-            A facilities management company specializing in construction, turnkey solutions, civil and electrical works, glazing, plant hire and the supply around a site. Level 1 BBBEE.
+            A facilities management company for construction, civil works, electrical work and certificates of compliance, plumbing, and glass and aluminium fabrication, maintenance and installation. CSD registered. Level 1 BBBEE.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/construction" className="bg-orange px-5 py-3 text-sm font-semibold text-white hover:bg-orange-deep">

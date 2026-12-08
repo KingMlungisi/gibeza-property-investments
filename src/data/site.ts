@@ -1,6 +1,8 @@
 export type Trade = "civil" | "electrical" | "mechanical" | "glazing" | "lighting";
 
 export const email = "mcsidu@gmail.com";
+export const ckNumber = "2009/109677/23";
+export const csdNumber = "MAAA0792510";
 
 export const offices = [
   {
@@ -8,12 +10,12 @@ export const offices = [
     lines: ["332 Zone HH, Soshanguve", "Pretoria, Gauteng", "0152"],
   },
   {
-    name: "Vereeniging",
-    lines: ["12 Jan Hettema Street", "Unitas Park, Gauteng", "1943"],
-  },
-  {
     name: "Kuruman",
     lines: ["41 Boikhutso Street", "Mothibistad, Northern Cape", "8460"],
+  },
+  {
+    name: "Vereeniging",
+    lines: ["12 Jan Hettema Street", "Unitas Park, Gauteng", "1943"],
   },
   {
     name: "uPhongolo",

@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { tabs } from "@/components/site/header";
 import { LogoMark } from "@/components/site/logo-mark";
-import { email, postal } from "@/data/site";
+import { email, offices, postal } from "@/data/site";
 
 export function Footer() {
   return (
@@ -29,7 +29,16 @@ export function Footer() {
           <a href={`mailto:${email}`} className="mt-3 block text-sm text-[#f4f1ec]/80 hover:text-[#f4f1ec]">
             {email}
           </a>
-          <p className="mt-3 text-sm text-[#f4f1ec]/60">Postal: {postal}</p>
+          <ul className="mt-4 space-y-3 text-sm text-[#f4f1ec]/75">
+            {offices.map((office) => (
+              <li key={office.name}>
+                <span className="font-semibold text-[#f4f1ec]">{office.name}.</span> {office.lines.join(", ")}
+              </li>
+            ))}
+            <li>
+              <span className="font-semibold text-[#f4f1ec]">Postal.</span> {postal}
+            </li>
+          </ul>
         </div>
       </div>
     </footer>

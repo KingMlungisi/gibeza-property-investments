@@ -56,7 +56,7 @@ function Basket() {
       phone: String(data.get("phone") ?? ""),
     };
     saveClient(details);
-    const lines = items.map((item) => `${item.qty} \u00d7 ${item.name} at ${priceFor(item.name, shopIndex)}`).join("\n");
+    const lines = items.map((item) => `${item.qty} × ${item.name} at ${priceFor(item.name, shopIndex)}`).join("\n");
     const body = [
       `Name: ${details.name}`,
       `Company: ${details.company}`,

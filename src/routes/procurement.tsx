@@ -110,7 +110,7 @@ function Procurement() {
               </label>
               {error ? <p className="text-sm text-orange">{error}</p> : null}
               <button type="submit" disabled={pending} className="bg-orange px-4 py-3 text-sm font-semibold text-paper disabled:opacity-60">
-                {pending ? "Opening\u2026" : "Open documents"}
+                {pending ? "Opening…" : "Open documents"}
               </button>
             </form>
           </div>

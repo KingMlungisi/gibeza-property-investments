@@ -15,7 +15,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Gibeza Property Investments — building, engineering, glazing, horticulture and medical supply in South Africa.",
+          "Gibeza Property Investments CC is a CSD registered company for electrical work and certificates of compliance, plumbing, glass and aluminium fabrication, maintenance and installation, civil works, fire-rated glass and building. CK 2009/109677/23. CSD MAAA0792510. Level 1 BBBEE.",
       },
       { name: "theme-color", content: "#141414" },
     ],

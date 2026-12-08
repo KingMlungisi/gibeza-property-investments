@@ -464,10 +464,10 @@ function References({ number }: { number: number }) {
 function Offices({ number }: { number: number }) {
   const places = [
     ["Head office", "332 Zone HH, Soshanguve, Pretoria, 0152"],
-    ["Postal", "Duplex 9, 38 Basuin Crescent, Pretorius Park, Garsfontein, 0081"],
-    ["Vereeniging", "12 Jan Hettema Street, Unitas Park, 1943"],
     ["Kuruman", "41 Boikhutso Street, Mothibistad, 8460"],
+    ["Vereeniging", "12 Jan Hettema Street, Unitas Park, 1943"],
     ["uPhongolo", "B845 Sikhosana Street, Ncotshane, 3170"],
+    ["Postal", "Duplex 9, 38 Basuin Crescent, Pretorius Park, Garsfontein, 0081"],
   ];
   return (
     <Frame kicker="OFFICES" title="Where to find us." number={number}>
