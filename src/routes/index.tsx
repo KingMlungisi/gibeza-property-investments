@@ -106,7 +106,7 @@ const buildingGlints = [{ x: 1688, y: 860, delay: "0.62s" }];
 function Home() {
   return (
     <Shell>
-      <section className="relative min-h-[92vh] overflow-hidden bg-[#141414] text-[#f4f1ec]">
+      <section className="hero-frame relative overflow-hidden bg-[#141414] text-[#f4f1ec]">
         <img src="/photos/hero-day.jpg" alt="" className="hero-photo hero-day" />
         <img
           src="/photos/hero-night.jpg"
@@ -116,7 +116,7 @@ function Home() {
         <div className="hero-shade" />
         <svg
           viewBox={`0 0 ${HERO_W} ${HERO_H}`}
-          preserveAspectRatio="xMidYMid slice"
+          preserveAspectRatio="xMidYMin slice"
           className="pointer-events-none absolute inset-0 z-[1] h-full w-full"
           aria-hidden="true"
         >
@@ -155,7 +155,7 @@ function Home() {
           </g>
         </svg>
         <div className="absolute top-0 right-0 z-[2] h-full w-3 bg-orange" aria-hidden="true" />
-        <div className="relative z-[2] mx-auto flex min-h-[92vh] max-w-6xl flex-col justify-end px-4 py-24">
+        <div className="relative z-[2] mx-auto flex min-h-[70vh] max-w-6xl flex-col justify-end px-4 py-16 md:min-h-0 md:absolute md:inset-0">
           <p className="text-sm font-semibold tracking-widest text-orange">GIBEZA PROPERTY INVESTMENTS</p>
           <p className="mt-4 max-w-2xl text-lg text-[#f4f1ec]/85">
             A facilities management company for construction, civil works, electrical work and certificates of compliance, plumbing, and glass and aluminium fabrication, maintenance and installation. CSD registered. Level 1 BBBEE.

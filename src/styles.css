@@ -62,12 +62,25 @@ html.night .text-rose {
   color: #e7b7bc;
 }
 
+.hero-frame {
+  width: 100%;
+  aspect-ratio: 3584 / 2016;
+}
+
+@media (max-width: 767px) {
+  .hero-frame {
+    aspect-ratio: auto;
+    min-height: 78vh;
+  }
+}
+
 .hero-photo {
   position: absolute;
   inset: 0;
   height: 100%;
   width: 100%;
   object-fit: cover;
+  object-position: center top;
 }
 
 .hero-day {
